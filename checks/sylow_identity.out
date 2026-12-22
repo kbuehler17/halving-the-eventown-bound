@@ -1,0 +1,7 @@
+2 |P| 2 cosets 1 mismatch 0 min lhs 4
+3 |P| 2 cosets 3 mismatch 0 min lhs 2
+4 |P| 8 cosets 3 mismatch 0 min lhs 16
+5 |P| 8 cosets 15 mismatch 0 min lhs 12
+6 |P| 16 cosets 45 mismatch 0 min lhs 16
+7 |P| 16 cosets 315 mismatch 0 min lhs 8
+8 |P| 128 cosets 315 mismatch 0 min lhs 256

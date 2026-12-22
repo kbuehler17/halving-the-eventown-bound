@@ -1,0 +1,13 @@
+n=3 blocks [2, 1] |P|=2: all 6 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 2
+n=4 blocks [4] |P|=8: all 24 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 8
+n=5 blocks [4, 1] |P|=8: all 120 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 6
+n=6 blocks [4, 2] |P|=16: all 720 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 8
+n=7 blocks [4, 2, 1] |P|=16: all 5040 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 4
+n=8 blocks [8] |P|=128: all 40320 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 16
+n=9 blocks [8, 1] |P|=128: random 400 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 14
+n=10 blocks [8, 2] |P|=256: random 300 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 24
+n=11 blocks [8, 2, 1] |P|=256: random 300 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 14
+n=12 blocks [8, 4] |P|=1024: random 60 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 32
+n=13 blocks [8, 4, 1] |P|=1024: random 60 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 24
+n=14 blocks [8, 4, 2] |P|=2048: random 30 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 64
+n=15 blocks [8, 4, 2, 1] |P|=2048: random 30 elements g, formula violated 0 times, cosets without odd-order element 0, smallest det(S+N) = 48
